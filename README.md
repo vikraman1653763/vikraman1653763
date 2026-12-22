@@ -9,7 +9,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vikraman1653763&label=Profile%20views&color=0e75b6&style=flat" alt="vikraman1653763" /> </p>
 
-- 🔭 I’m currently working as a **Software Developer** at **Ramco Systems** in Chennai.
+- 🔭 I’m currently working as a **Software Engineer** at **Ramco Systems** in Chennai.
 - 💻 Recently architected an **agentic error diagnostic system** (leveraging AWS Bedrock, MCP, and Milvus Vector DB) and engineered automated **CI/CD pipelines**.
 - 🌱 I’m currently focusing on **Full Stack Development (MERN, Next.js, Python/FastAPI)** and building **AI-integrated web applications**.
 - 🎓 Master of Science in Computer Science (University of Madras).
