@@ -11,7 +11,7 @@
 
 - 🔭 I’m currently working as a **Software Engineer** at **Ramco Systems** in Chennai.
 - 💻 Recently architected an **agentic error diagnostic system** (AWS, MCP, and Milvus Vector DB) and engineered automated **CI/CD pipelines**.
-- 🌱 I’m currently focusing on **Full Stack Development (MERN, Next.js, Python/FastAPI)** and building **AI-integrated web applications**.
+- 🌱 I’m currently focusing on **Full Stack Development (MERN, Python/FastAPI)** and building **AI-integrated web applications**.
 - 🎓 Master of Science in Computer Science (University of Madras).
 - 📫 How to reach me: **vikraman1653763@gmail.com**
 
